@@ -1,0 +1,34 @@
+[
+    {
+        "id": "CDC_001",
+        "source": "CDC",
+        "title": "Coronary Artery Disease",
+        "category": "coronary_artery_disease",
+        "url": "https://www.cdc.gov/heart-disease/about/coronary-artery-disease.html",
+        "language": "en"
+    },
+    {
+        "id": "CDC_002",
+        "source": "CDC",
+        "title": "Heart Attack",
+        "category": "heart_attack",
+        "url": "https://www.cdc.gov/heart-disease/about/heart-attack.html",
+        "language": "en"
+    },
+    {
+        "id": "WHO_001",
+        "source": "WHO",
+        "title": "Cardiovascular Diseases",
+        "category": "cardiovascular_diseases",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-%28CVDs%29",
+        "language": "en"
+    },
+    {
+        "id": "WHO_002",
+        "source": "WHO",
+        "title": "Hypertension",
+        "category": "hypertension",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+        "language": "en"
+    }
+]
